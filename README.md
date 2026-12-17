@@ -8,4 +8,4 @@ Hello, the name's ____ / Ioner.
 
 • c*h anytime, I don't mind at all, just you know my attention was somewhere else entirely. Lost in thoughts I think.
 
-• First interaction might be awkward, so I expect you to ignore it and move on.
+• First interaction might be awkward, so I expect you to ignore it.
