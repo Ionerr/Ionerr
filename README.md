@@ -6,6 +6,6 @@ Hello, the name's ____ / Ioner.
 
 • Mostly inactive, afk / offtab. I Often play 🎮 s/ watch vids/ listening to 🎵 s. 
 
-• c*h anytime, I don't mind at all because my attention was somewhere else entirely, so I don't really pay any attention from the screen.
+• c*h anytime, I don't mind at all, just you know my attention was somewhere else entirely. Lost in thoughts I think.
 
 • First interaction might be awkward, so I expect you to ignore it and move on.
