@@ -1,11 +1,10 @@
-Hello, the name's ____ / Ioner. 
+Hello, the name's ____ / loner.
+• 18yrs old, [ 17 below, strictly limit interactions] 
 
-• 18, Strictly limit interactions such as inappropriate jokes, gossips & others conversation to avoid accusations, dramas & etc...
+• Down to interact if only you're comfortable and cautious 
 
-• However there's few I would consider you interact w/ me, if you're comfortable. "Compliments, Dandy's world stuff, and so on... I don't know." 
+• Mostly inactive, AFk & Playing/Watching 🎮s, vids & 🎵s.
 
-• Mostly inactive, afk / offtab. I Often play 🎮 s/ watch vids/ listening to 🎵 s. 
+• C*h anytime, I don't mind at all. 
 
-• c*h anytime, I don't mind at all, just you know my attention was somewhere else entirely. Lost in thoughts I think.
-
-• First interaction might be awkward, so I expect you to ignore it.
+• Awkward at first
