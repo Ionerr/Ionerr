@@ -1,4 +1,5 @@
 Hello, the name's ____ / loner.
+
 • 18yrs old, [ 17 below, strictly limit interactions] 
 
 • Down to interact if only you're comfortable and cautious 
