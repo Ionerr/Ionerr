@@ -4,7 +4,7 @@ Hello, the name's ____ / loner.
 
 • Down to interact if only you're comfortable and cautious 
 
-• Mostly inactive, AFk & Playing/Watching 🎮s, vids & 🎵s.
+• Mostly inactive, AFk & Often Playing/Watching 🎮s, vids & 🎵s.
 
 • C*h anytime, I don't mind at all. 
 
